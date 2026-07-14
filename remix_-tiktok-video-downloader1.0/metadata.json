@@ -1,0 +1,8 @@
+{
+  "name": "Remix: TikTok Video Downloader",
+  "description": "Phần mềm quét và tải hàng loạt video TikTok theo kênh, từ khóa và hashtag với giao diện hiện đại, dễ sử dụng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
